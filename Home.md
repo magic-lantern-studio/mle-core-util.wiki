@@ -1,0 +1,7 @@
+Welcome to the mle-core-util wiki!
+
+This wiki provides user and developer documentation for the Magic Lantern Studio utility libraries. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki).
+
+Legacy documentation can still be found on the SourceForge wiki at:
+
+[SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
