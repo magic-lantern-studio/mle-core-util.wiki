@@ -1,4 +1,4 @@
-Information on how to build the Magic Lantern mlutil library can be found at:
+Information on how to build the Magic Lantern **mlutil** library can be found at:
 
 * [Build Instructions for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-util-library-for-tools)
 * [Build Instructions for Qt Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Qt-Linux-Platform#dependencies) - Use the mlutil.pro Qt Creator project
