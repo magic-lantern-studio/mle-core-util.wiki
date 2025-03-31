@@ -9,4 +9,4 @@ Package deployments of **mlutil.zip** will be staged at https://github.com/magic
 The history of deployments can be found at https://ci.appveyor.com/project/WizzerWorks/mle-core-util/deployments.
 
 >[!Note]
-> Many of these historical package deployments are obsolete. So you will not be able to find them in the **mle_ci** repository.
+> Many of these historical package deployments are obsolete. So you will not be able to find them in the **mle_ci** repository since they have been removed.
