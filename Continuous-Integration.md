@@ -12,3 +12,11 @@ The history of deployments can be found at
 
 >[!Note]
 > Many of these historical package deployments are obsolete. So, you will not be able to find packages in the **mle_ci** repository since they have been removed.
+
+## Download Deployment
+
+To download a CI deployment from the **mle-ci** repository, you can use curl:
+
+~~~~~
+curl -k -LO https://github.com/magic-lantern-studio/mle-ci/releases/download/mlutil-ubuntu2204-v1.0.57/mlutil.zip
+~~~~~
