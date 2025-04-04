@@ -15,8 +15,16 @@ The history of deployments can be found at
 
 ## Download Deployment
 
-To download a CI deployment from the **mle-ci** repository, you can use curl:
+To download a CI deployment from the **mle-ci** repository, you can use curl.
+
+### Linux Platform
 
 ~~~~~
 curl -k -LO https://github.com/magic-lantern-studio/mle-ci/releases/download/mlutil-ubuntu2204-latest/mlutil.zip
+~~~~~
+
+### Windows Platform
+
+~~~~~
+curl -k -LO https://github.com/magic-lantern-studio/mle-ci/releases/download/mlutil-msvc17-latest/mlutil.zip
 ~~~~~
