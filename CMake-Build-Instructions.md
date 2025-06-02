@@ -26,3 +26,22 @@ cmake -Hbuild -Bbuild_release -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_T
 This will generate _.project_ and _.cproject_ files for the Eclipse IDE. To use, import the Eclipse project now located in the _build_release_ directory. If successful you should see the following project in the "Project Explorer":
 
 TBD - insert image here
+
+# Build libmlutil
+
+Build the Magic Lantern Runtime library, **libmlutil.so**:
+
+~~~~~~
+cd runtime_build
+make
+~~~~~~
+
+# Install libmlutil
+
+To install the library, header files and documentation, do the following:
+
+~~~~~
+make install
+~~~~~
+
+The library will be installed in _$MLE_ROOT/lib_. The header files will be installed in the _$MLE_ROOT/include/mle_ directory. HTML pages are populated in the _$MLE_ROOT/doc/core/html_ directory. The manual pages are installed into _$MLE_ROOT/doc/core/man_.
