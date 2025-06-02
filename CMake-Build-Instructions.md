@@ -8,7 +8,7 @@ The _**libmlutil**_ Magic Lantern Utility Library may now be built using CMake.
 To generate a build environment with UNIX Makefiles do the following:
 
 ~~~~~
-cd $MLE_HOME/Core/mlert/linux
+cd $MLE_HOME/Core/util/linux
 cmake -Hbuild -Bbuild_release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
@@ -29,10 +29,10 @@ TBD - insert image here
 
 # Build libmlutil
 
-Build the Magic Lantern Runtime library, **libmlutil.so**:
+Build the Magic Lantern Utility library, **libmlutil.so**:
 
 ~~~~~~
-cd runtime_build
+cd build_release
 make
 ~~~~~~
 
