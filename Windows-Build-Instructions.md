@@ -1,6 +1,6 @@
 The **mlutil.lib** Magic Lantern Utility Library may be built using Visual Studio 2022.
 
-These instructions build the Core util libraries for the Magic Lantern Studio SDK and tools.
+These instructions build the Core utility libraries for the Magic Lantern Studio SDK and tools.
 
 # Visual Studio Build Instructions
 
