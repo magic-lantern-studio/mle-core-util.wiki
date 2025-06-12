@@ -2,6 +2,12 @@ The **mlutil.lib** Magic Lantern Utility Library may be built using Visual Studi
 
 These instructions build the Core utility libraries for the Magic Lantern Studio SDK and tools.
 
+# Dependencies
+
+The following dependencies are required to build these libraries:
+
+* [Environment Variables](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-Visual-Studio#environment-variables)
+
 # Visual Studio Build Instructions
 
 Use the **mlutil.sln** Visual Studio Solution
