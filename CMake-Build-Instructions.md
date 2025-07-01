@@ -13,7 +13,7 @@ cmake -Hbuild -Bmlutil_release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -D
 ~~~~~
 
 >[!Note]
-> To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**. You may also wish to use a -B <path-to-build> that is more informative (i.e. -Bmlutil_debug).
+> To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**. You may also wish to use a -B \<path-to-build\> that is more informative (i.e. -Bmlutil_debug).
 
 ## Eclipse IDE Support
 
