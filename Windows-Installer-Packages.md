@@ -9,7 +9,7 @@ These projects are included in the mlutil Visual Studio 2022 _Solution_.
 
 Build the Release package by right-clicking on the _mlutil_package_ Visual Studio 2022 project and selecting **Build**.
 
-The Release **mlutil_package.msi** file will be found in the _util/win32/build/msvc17/mlutil_package/Release_ directory.
+The Release **mlutil_package.msi** file will be found in the _$MLE_ROOT\Core\util\win32\build\msvc17\mlutil_package\Release_ directory.
 
 ## Install mlutil Release
 
@@ -26,7 +26,7 @@ This will install the mlutil library and header files in the TARGETDIR.
 
 Build the Debug package by right-clicking on the _mlutil_debug_package_ Visual Studio 2022 project and selecting **Build**.
 
-The Debug **mlutil_debug_package.msi** file will be found in the _util/win32/build/msvc17/mlutil_debug_package/Debug_ directory.
+The Debug **mlutil_debug_package.msi** file will be found in the _$MLE_ROOT\Core\util\win32\build\msvc17\mlutil_debug_package/Debug_ directory.
 
 ## Install mlutil Debug
 
