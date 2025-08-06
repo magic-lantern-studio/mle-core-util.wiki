@@ -14,7 +14,7 @@ This is now the preferred way to build the MSI packages for the mlutil libraries
 
 Select the **Release** configuration in Visual Studio 2022 mlutil Solution. Build the package by right-clicking on the _mlutil_wix_package_ Visual Studio 2022 project and selecting **Build**. The mlutil Release library will be built and the artifacts will be placed into the MSI package.
 
-The Release **mlutil_wix_package.msi** file will be found in the _%MLE_ROOT%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Release\en-US_ directory.
+The Release **mlutil_wix_package.msi** file will be found in the _%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Release\en-US_ directory.
 
 ### Install mlutil Release Package
 
@@ -24,7 +24,7 @@ TBD
 
 Select the **Debug** configuration in Visual Studio 2022 mlutil Solution. Build the package by right-clicking on the _mlutil_wix_package_ Visual Studio 2022 project and selecting **Build**. The mlutild Debug library will be built and the artifacts will be placed into the MSI package.
 
-The Debug **mlutil_wix_package.msi** file will be found in the _%MLE_ROOT%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Release\en-US_ directory.
+The Debug **mlutil_wix_package.msi** file will be found in the _%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Release\en-US_ directory.
 
 ### Install mlutild Debug Package
 
@@ -40,7 +40,7 @@ TBD
 
 Build the Release package by right-clicking on the _mlutil_package_ Visual Studio 2022 project and selecting **Build**.
 
-The Release **mlutil_package.msi** file will be found in the _%MLE_ROOT%\Core\util\win32\build\msvc17\mlutil_package\Release_ directory.
+The Release **mlutil_package.msi** file will be found in the _%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_package\Release_ directory.
 
 ### Install mlutil Release Package
 
@@ -61,7 +61,7 @@ This will install the mlutil library and header files in the TARGETDIR.
 
 Build the Debug package by right-clicking on the _mlutil_debug_package_ Visual Studio 2022 project and selecting **Build**.
 
-The Debug **mlutil_debug_package.msi** file will be found in the _%MLE_ROOT%\Core\util\win32\build\msvc17\mlutil_debug_package\Debug_ directory.
+The Debug **mlutil_debug_package.msi** file will be found in the _%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_debug_package\Debug_ directory.
 
 ### Install mlutil Debug
 
