@@ -30,7 +30,7 @@ The Debug **mlutil_wix_package.msi** file will be found in the _%MLE_ROOT%\Core\
 
 TBD
 
-# Setup Project for MSI Release Package (Deprecated)
+# Setup Projects for MSI Packages (Deprecated)
 
 ## Build mlutil Release Package (Deprecated)
 
