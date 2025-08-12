@@ -34,7 +34,7 @@ The Debug **mlutil_wix_package.msi** file will be found in the _%MLE_HOME%\Core\
 
 ### Install mlutild Debug Package
 
-To install the mlutil SDK, use
+To install the mlutild SDK, use
 
 ~~~~~
 msiexec /i "mlutil_package.msi" /qb INSTALLFOLDER="C:\Users\marks\tmp"
