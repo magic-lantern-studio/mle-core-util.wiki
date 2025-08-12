@@ -12,7 +12,7 @@ The following dependencies are required to build these libraries:
 
 Use the **mlutil.sln** Visual Studio Solution
 
-  * Visual Studio 2022 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc75\mleutil.sln"_
+  * Visual Studio 2022 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc17\mleutil.sln"_
   * Visual Studio 2017 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_ (**Obsolete**)
   * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Obsolete**)
