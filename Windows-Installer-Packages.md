@@ -18,7 +18,13 @@ The Release **mlutil_wix_package.msi** file will be found in the _%MLE_HOME%\Cor
 
 ### Install mlutil Release Package
 
-TBD
+To install the mlutil SDK, use
+
+~~~~~
+msiexec /i "mlutil_package.msi" /qb INSTALLFOLDER="C:\Users\marks\tmp"
+~~~~~
+
+This will place the library and header files in the _C:\Users\marks\tmp\MagicLantern_ directory.
 
 ## Build mlutild Debug Package
 
@@ -28,7 +34,13 @@ The Debug **mlutil_wix_package.msi** file will be found in the _%MLE_HOME%\Core\
 
 ### Install mlutild Debug Package
 
-TBD
+To install the mlutil SDK, use
+
+~~~~~
+msiexec /i "mlutil_package.msi" /qb INSTALLFOLDER="C:\Users\marks\tmp"
+~~~~~
+
+This will place the library and header files in the _C:\Users\marks\tmp\MagicLantern_ directory.
 
 # Setup Projects for MSI Packages (Deprecated)
 
