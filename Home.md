@@ -8,8 +8,8 @@ Build instructions may be found on the [Build Environment](https://github.com/ma
 
 ## Build Status
 
-  * AppVeyor CI for Ubuntu 22.04 LTS 64-bit: <img src="https://ci.appveyor.com/api/projects/status/jdax43js3ip53gxx?svg=true" alt="Linux Project Badge">
-  * AppVeyor CI for Visual Studio 2022: <img src="https://ci.appveyor.com/api/projects/status/fi70lj0qxprjxse4?svg=true" alt="Windows Project Badge">
+  * Actions CI for Ubuntu 24.04 LTS 64-bit: <img src="https://ci.appveyor.com/api/projects/status/jdax43js3ip53gxx?svg=true" alt="Linux Project Badge">
+  * Actions CI for Visual Studio 2022: <img src="https://ci.appveyor.com/api/projects/status/fi70lj0qxprjxse4?svg=true" alt="Windows Project Badge">
 
 # Magic Lantern Documentation
 
