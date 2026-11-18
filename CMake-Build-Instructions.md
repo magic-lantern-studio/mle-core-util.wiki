@@ -32,7 +32,7 @@ TBD - insert image here
 Build the Magic Lantern Utility library, **libmlutil.so**:
 
 ~~~~~~
-cd build_release
+cd mlutil_release
 make
 ~~~~~~
 
