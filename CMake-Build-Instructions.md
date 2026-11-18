@@ -3,6 +3,10 @@ The _**libmlutil**_ Magic Lantern Utility Library may now be built using CMake.
 >[!Note]
 > This is now the preferred way to build _libmlutil_. The autoconf process will soon be deprecated (TBD).
 
+# Dependencies
+
+* CMake version 3.10 or greater
+
 # Run CMake
 
 To generate a build environment with UNIX Makefiles do the following:
