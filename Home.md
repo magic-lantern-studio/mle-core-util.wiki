@@ -8,12 +8,10 @@ Build instructions may be found on the [Build Environment](https://github.com/ma
 
 ## Build Status
 
-  * Actions CI for Ubuntu 24.04 LTS 64-bit:
-<a href="https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/ubuntu-24.04.yml">
+  * Actions CI for Ubuntu 24.04 LTS 64-bit: <a href="https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 build">
 </a>
-  * Actions CI for Visual Studio 2022:
-<a href="https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/windows-msvc17.yml">
+  * Actions CI for Visual Studio 2022: <a href="https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/windows-msvc17.yml">
   <img src="https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/windows-msvc17.yml/badge.svg" alt="Windows build">
 </a>
 
