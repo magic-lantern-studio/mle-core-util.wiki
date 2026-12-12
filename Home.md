@@ -27,13 +27,13 @@ Unit tests for Ubuntu 24.04 LTS 64-bit:
 
 See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
 
-# API Reference
-
-The [API reference](https://magic-lantern-studio.github.io/mle-core-util/) describes the public headers of libmlutil. It is also available as Unix manual pages.
-
 # Magic Lantern Documentation
 
 Additional Magic Lantern Studio Organization documentation can be found on the [project web site](https://magic-lantern-studio.github.io).
+
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-core-util/) describes the public headers of libmlutil. It is also available as Unix manual pages.
 
 ## Legacy Documentation [Deprecated]
 
