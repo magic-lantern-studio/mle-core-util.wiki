@@ -92,7 +92,7 @@ The trace test writes its file ("_MlTraceTest.log_") in the current directory, s
 
 # Continuous Integration
 
-The [Unit Tests (Windows 11)](https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/unit-tests-windows-11.yml) workflow runs the tests after the [Build (Windows, Visual Studio 2022)](https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/continuous-integration-windows-msvc17.yml) workflow succeeds on the master branch, for the same commit (it can also be started by hand). It downloads the libraries that the build made (the artifacts `mle-core-util-windows-Debug` and `mle-core-util-windows-Release`) into `MLE_ROOT`, builds the tests and runs ctest, as in [Using CMake](#using-cmake).
+The [Unit Tests (Windows 11)](https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/unit-tests-windows-11.yml) workflow runs the tests after the [Build (Windows, Visual Studio 2022)](https://github.com/magic-lantern-studio/mle-core-util/actions/workflows/continuous-integration-windows-msvc17.yml) workflow succeeds on the master branch, for the same commit (it can also be started by hand). It downloads the libraries that the build made (the artifacts `mle-core-util-windows-Debug` and `mle-core-util-windows-Release`) into `MLE_ROOT`, builds the tests and runs ctest, as in [Using CMake](#using-cmake). See also [Continuous Integration](Continuous-Integration).
 
 It tests both Debug and Release on two GitHub runners:
 
